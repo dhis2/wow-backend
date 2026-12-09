@@ -212,6 +212,7 @@ The table below contains a list of migration versions. Please reserve the approp
 | V2_42_55 | https://dhis2.atlassian.net/browse/DHIS2-21917 |
 | V2_42_56 | https://dhis2.atlassian.net/browse/DHIS2-22301 |
 | V2_42_57 | https://dhis2.atlassian.net/browse/DHIS2-16673 |
+| V2_42_58 | https://dhis2.atlassian.net/browse/DHIS2-22591 |
 
 ### 2.41
 | Version  | Pull request URL |
