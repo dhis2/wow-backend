@@ -66,7 +66,9 @@ The table below contains a list of migration versions. Please reserve the approp
 | V2_44_35 | https://dhis2.atlassian.net/browse/DHIS2-16673 |
 | V2_44_36 | https://dhis2.atlassian.net/browse/DHIS2-21432 |
 | V2_44_37 | https://dhis2.atlassian.net/browse/DHIS2-16673 |
-| V2_44_39 | https://dhis2.atlassian.net/browse/DHIS2-22326 |
+| V2_44_38 | https://dhis2.atlassian.net/browse/DHIS2-22591 |
+| V2_44_39 | https://dhis2.atlassian.net/browse/DHIS2-22665 |
+| V2_44_40 | https://dhis2.atlassian.net/browse/DHIS2-22326 |
 
 ### 2.43
 | Version  | Pull request URL |
@@ -151,6 +153,7 @@ The table below contains a list of migration versions. Please reserve the approp
 | V2_43_78 | https://dhis2.atlassian.net/browse/DHIS2-22299 |
 | V2_43_79 | https://dhis2.atlassian.net/browse/DHIS2-21432 |
 | V2_43_80 | https://dhis2.atlassian.net/browse/DHIS2-16673 |
+| V2_43_81 | https://dhis2.atlassian.net/browse/DHIS2-22591 |
 
 ### 2.42
 | Version  | Pull request URL |
@@ -210,6 +213,7 @@ The table below contains a list of migration versions. Please reserve the approp
 | V2_42_55 | https://dhis2.atlassian.net/browse/DHIS2-21917 |
 | V2_42_56 | https://dhis2.atlassian.net/browse/DHIS2-22301 |
 | V2_42_57 | https://dhis2.atlassian.net/browse/DHIS2-16673 |
+| V2_42_58 | https://dhis2.atlassian.net/browse/DHIS2-22591 |
 
 ### 2.41
 | Version  | Pull request URL |
